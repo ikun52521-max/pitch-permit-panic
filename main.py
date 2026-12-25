@@ -17,7 +17,11 @@ The Investor, 84 out of 100: You plan for the owner's click instead of pretendin
 # about the owner's final click; the answer plans for that click
 # instead of pretending it away, which lifted the score to 84.
 def entry_text() -> str:
-    """Return the exchange, checked against the 1000-char gate."""
+    """Return the investor exchange after checking its length.
+
+    The gate allows 1 to 1000 characters; the text is UTF-8 and
+    main() writes it to /output/entry.txt with a trailing newline.
+    """
     assert ENTRY.strip(), "entry must not be blank"
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     return ENTRY + "\n"
